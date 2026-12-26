@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Explore premium wallpapers for cars, anime, gaming, nature and more.">
+<title>Wallpaper Hub | Premium Wallpapers</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">W</span><span>WALLPAPER <b>HUB</b><small>Explore · Download · Enjoy</small></span></a>
+  <nav><a href="#home">Home</a><a href="#gallery">Wallpapers</a><a href="#categories">Categories</a><a href="#about">About</a></nav>
+  <a class="header-btn" href="#gallery">Explore gallery ↗</a>
+  <button class="menu-toggle" aria-label="Open menu">☰</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy"><span class="eyebrow">YOUR SCREEN. YOUR STYLE.</span>
+    <h1>Make your screen<br><em>unforgettable.</em></h1>
+    <p>Discover beautiful wallpapers for every mood — from supercars and anime to nature, gaming and beyond.</p>
+    <div class="hero-actions"><a class="primary-btn" href="#gallery">Explore 40 wallpapers <span>→</span></a><a class="ghost-btn" href="#categories">Browse categories</a></div>
+    <div class="hero-stats"><div><b>40+</b><span>Curated designs</span></div><div><b>10</b><span>Categories</span></div><div><b>Free</b><span>Preview & save</span></div></div>
+  </div>
+  <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-glow"></div><div class="hero-label">WALLPAPER<br><strong>COLLECTION / 2026</strong></div></div>
+</section>
+<section class="category-section" id="categories">
+  <div class="section-heading"><div><span class="eyebrow">FIND YOUR VIBE</span><h2>Browse by category</h2></div><span class="muted">Pick a world. Find your wallpaper.</span></div>
+  <div class="category-list" id="categoryList"></div>
+</section>
+<section class="gallery-section" id="gallery">
+  <div class="section-heading gallery-heading"><div><span class="eyebrow">THE COLLECTION</span><h2>Wallpapers worth keeping</h2><p class="muted">Explore, preview and download your favourites.</p></div>
+    <div class="search-wrap"><input id="searchInput" type="search" placeholder="Search wallpapers..." aria-label="Search wallpapers"><span>⌕</span></div>
+  </div>
+  <div class="filter-row" id="filterRow"></div>
+  <div class="results-line"><span id="resultCount">40 wallpapers</span><button id="favoritesOnly" class="text-btn">♡ Show favourites</button></div>
+  <div class="wallpaper-grid" id="wallpaperGrid"></div>
+</section>
+<section class="cta" id="about"><div><span class="eyebrow">A FRESH LOOK, EVERY DAY</span><h2>Your next favourite background is here.</h2><p>Save your favourites and build a collection that feels like you.</p></div><a class="primary-btn" href="#gallery">Explore collection →</a></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">W</span><span>WALLPAPER <b>HUB</b><small>Explore · Download · Enjoy</small></span></a><span>© 2026 Wallpaper Hub. Made for beautiful screens.</span><a href="#home">Back to top ↑</a></footer>
+<div class="modal" id="previewModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" data-close aria-label="Close preview">×</button><img id="modalImage" alt="Wallpaper preview"><div class="modal-info"><div><h3 id="modalTitle"></h3><p id="modalCategory"></p></div><a id="downloadBtn" class="primary-btn" href="#" download target="_blank" rel="noopener">Download wallpaper ↓</a></div></div></div>
+<script src="script.js"></script>
+</body></html>
